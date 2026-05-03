@@ -1,0 +1,30 @@
+{
+  "camera": {
+    "source": 0,
+    "target_fps": 25,
+    "reconnect_delay_seconds": 3,
+    "frame_width": 640,
+    "frame_height": 480
+  },
+  "detector": {
+    "model_path": "C:/Users/Humbe/PycharmProjects/VICAR/modelos/yolov8nCustom.onnx",
+    "confidence_threshold": 0.5
+  },
+  "tracker": {
+    "min_wash_time_seconds": 120,
+    "max_disappeared_frames": 30
+  },
+  "business": {
+    "precio_lavado": 60.0,
+    "pin_settings": "1234"
+  },
+  "persistence": {
+    "db_path": "data/vicar_records.db",
+    "state_save_interval_seconds": 10
+  },
+  "ui": {
+    "window_geometry": "1024x600",
+    "appearance_mode": "dark",
+    "color_theme": "blue"
+  }
+}
